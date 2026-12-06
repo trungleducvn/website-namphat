@@ -1,0 +1,194 @@
+{
+  "/": {
+    "file": "index.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/gioi-thieu": {
+    "file": "gioi-thieu.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham": {
+    "file": "san-pham.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/xop-pe-foam": {
+    "file": "san-pham__xop-pe-foam.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/xop-hoi": {
+    "file": "san-pham__xop-hoi.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/xop-eps": {
+    "file": "san-pham__xop-eps.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/vat-lieu-cach-nhiet": {
+    "file": "san-pham__vat-lieu-cach-nhiet.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/mang-pe": {
+    "file": "san-pham__mang-pe.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/bao-bi-dong-goi": {
+    "file": "san-pham__bao-bi-dong-goi.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/bang-keo-thung-carton": {
+    "file": "san-pham__bang-keo-thung-carton.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/cuon-xop-hoi-kho-nho-20cm-30cm-50cm-dong-hang-tmdt": {
+    "file": "san-pham__chi-tiet__cuon-xop-hoi-kho-nho-20cm-30cm-50cm-dong-hang-tmdt.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/mang-pe-quan-pallet-cong-nghiep": {
+    "file": "san-pham__chi-tiet__mang-pe-quan-pallet-cong-nghiep.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/tui-bac-giu-nhiet-thuc-pham-dong-lanh": {
+    "file": "san-pham__chi-tiet__tui-bac-giu-nhiet-thuc-pham-dong-lanh.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/cuon-xop-pe-opp-trang-bac-cach-nhiet-co-keo": {
+    "file": "san-pham__chi-tiet__cuon-xop-pe-opp-trang-bac-cach-nhiet-co-keo.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/xop-eps-khoi-tam-ty-trong-cao-nang-nen": {
+    "file": "san-pham__chi-tiet__xop-eps-khoi-tam-ty-trong-cao-nang-nen.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/xop-hoi-hong-chong-tinh-dien": {
+    "file": "san-pham__chi-tiet__xop-hoi-hong-chong-tinh-dien.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/cuon-xop-hoi-bong-bong-2-lop": {
+    "file": "san-pham__chi-tiet__cuon-xop-hoi-bong-bong-2-lop.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/khay-xop-pe-foam-dinh-hinh-ong-xop": {
+    "file": "san-pham__chi-tiet__khay-xop-pe-foam-dinh-hinh-ong-xop.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/cuon-xop-pe-foam-50mm-mau-den": {
+    "file": "san-pham__chi-tiet__cuon-xop-pe-foam-50mm-mau-den.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/cuon-xop-pe-foam-5mm-7mm-10mm": {
+    "file": "san-pham__chi-tiet__cuon-xop-pe-foam-5mm-7mm-10mm.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/cuon-xop-pe-foam-0-5mm-1mm-2mm": {
+    "file": "san-pham__chi-tiet__cuon-xop-pe-foam-0-5mm-1mm-2mm.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/tui-opp-cach-nhiet-va-tui-bong-khi-gia-cong-theo-yeu-cau": {
+    "file": "san-pham__chi-tiet__tui-opp-cach-nhiet-va-tui-bong-khi-gia-cong-theo-yeu-cau.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/tam-xop-cung-eps-lam-loi-panel-cach-nhiet-kho-lanh": {
+    "file": "san-pham__chi-tiet__tam-xop-cung-eps-lam-loi-panel-cach-nhiet-kho-lanh.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/xop-deo-pe-foam-cam-hoa-trang-tri-cuoi-hoi": {
+    "file": "san-pham__chi-tiet__xop-deo-pe-foam-cam-hoa-trang-tri-cuoi-hoi.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/ong-xop-pe-foam-tron-rong-va-dac-chen-khe": {
+    "file": "san-pham__chi-tiet__ong-xop-pe-foam-tron-rong-va-dac-chen-khe.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/tam-xop-pe-foam-cat-san-va-goc-xop-3-canh": {
+    "file": "san-pham__chi-tiet__tam-xop-pe-foam-cat-san-va-goc-xop-3-canh.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/thung-carton-dong-hang-3-lop-5-lop-xuat-khau": {
+    "file": "san-pham__chi-tiet__thung-carton-dong-hang-3-lop-5-lop-xuat-khau.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/bang-keo-dan-thung-trong-duc-in-logo": {
+    "file": "san-pham__chi-tiet__bang-keo-dan-thung-trong-duc-in-logo.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/tui-niem-phong-chong-soc-trang-bac-1-mat-p1": {
+    "file": "san-pham__chi-tiet__tui-niem-phong-chong-soc-trang-bac-1-mat-p1.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/xop-khoi-eps-tao-hinh-mo-hinh-trang-tri": {
+    "file": "san-pham__chi-tiet__xop-khoi-eps-tao-hinh-mo-hinh-trang-tri.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/tui-xop-hoi-tam-xop-hoi-cat-san": {
+    "file": "san-pham__chi-tiet__tui-xop-hoi-tam-xop-hoi-cat-san.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/xop-hoi-3-lop-bong-khi-25mm": {
+    "file": "san-pham__chi-tiet__xop-hoi-3-lop-bong-khi-25mm.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/tam-xop-pe-foam-duc-lo-lot-trai-cay": {
+    "file": "san-pham__chi-tiet__tam-xop-pe-foam-duc-lo-lot-trai-cay.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/san-pham/chi-tiet/tui-xop-pe-foam-hdpe-chong-tray": {
+    "file": "san-pham__chi-tiet__tui-xop-pe-foam-hdpe-chong-tray.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/bao-gia": {
+    "file": "bao-gia.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/gia-cong-theo-yeu-cau": {
+    "file": "gia-cong-theo-yeu-cau.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/tin-tuc": {
+    "file": "tin-tuc.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/kien-thuc-xop-pe-foam": {
+    "file": "kien-thuc-xop-pe-foam.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/kien-thuc-xop-hoi": {
+    "file": "kien-thuc-xop-hoi.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/vat-lieu-cach-nhiet": {
+    "file": "vat-lieu-cach-nhiet.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/tin-tuc/ung-dung-va-cong-dung-cua-mang-pe-foam-trong-thuc-te": {
+    "file": "tin-tuc__ung-dung-va-cong-dung-cua-mang-pe-foam-trong-thuc-te.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/tin-tuc/cach-toi-uu-chi-phi-khi-nhap-mut-xop-so-luong-lon": {
+    "file": "tin-tuc__cach-toi-uu-chi-phi-khi-nhap-mut-xop-so-luong-lon.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/tin-tuc/giai-phap-xop-cach-nhiet-pe-opp-va-eps-cho-nha-xuong": {
+    "file": "tin-tuc__giai-phap-xop-cach-nhiet-pe-opp-va-eps-cho-nha-xuong.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/tin-tuc/cach-dong-hang-shopee-khong-bi-vo": {
+    "file": "tin-tuc__cach-dong-hang-shopee-khong-bi-vo.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/lien-he": {
+    "file": "lien-he.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/tai-khoan": {
+    "file": "tai-khoan.html",
+    "contentType": "text/html; charset=utf-8"
+  },
+  "/sitemap.xml": {
+    "file": "sitemap.xml",
+    "contentType": "application/xml"
+  },
+  "/robots.txt": {
+    "file": "robots.txt",
+    "contentType": "text/plain"
+  }
+}

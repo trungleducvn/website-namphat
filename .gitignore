@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+.pages-work/
+public/static-data/
+.env.local
+data/
+backups/
+public/uploads/
+tsconfig.tsbuildinfo

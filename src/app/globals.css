@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --np-navy: #12345a;
+  --np-navy-dark: #0c2440;
+  --np-blue: #1976d2;
+  --np-orange: #f28c28;
+  --np-orange-hover: #df7915;
+  --np-bg: #f5f7fa;
+  --np-surface: #ffffff;
+  --np-text: #253347;
+  --np-muted: #5b6b7f;
+  --np-border: #dce3ec;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  background-color: var(--np-bg);
+  color: var(--np-text);
+  font-family: var(--font-be-vietnam), "Inter", system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+.np-card-hover {
+  transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.np-card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px -8px rgba(18, 52, 90, 0.14);
+  border-color: #bfd1e6;
+}
+
+@keyframes skeletonPulse {
+  0%, 100% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+.np-skeleton {
+  animation: skeletonPulse 1.5s ease-in-out infinite;
+  background-color: #e4eaf2;
+}
