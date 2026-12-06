@@ -89,6 +89,10 @@ const nextConfig: NextConfig = {
     loader: "custom",
     loaderFile: "./src/lib/pagesImageLoader.ts",
   },
+  experimental: {
+    staticGenerationMaxConcurrency: 1,
+    staticGenerationMinPagesPerWorker: 999,
+  },
 };
 
 export default nextConfig;

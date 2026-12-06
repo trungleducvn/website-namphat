@@ -20,6 +20,40 @@ function ensureColumn(db: DatabaseSync, table: string, column: string, definitio
   }
 }
 
+function sleepSync(ms: number) {
+  Atomics.wait(new Int32Array(new SharedArrayBuffer(4)), 0, 0, ms);
+}
+
+function runWithLockRetry<T>(fn: () => T, retries = 10): T {
+  for (let i = 0; ; i++) {
+    try {
+      return fn();
+    } catch (err) {
+      const msg = err instanceof Error ? err.message : String(err);
+      if (i < retries && msg.toLowerCase().includes("database is locked")) {
+        sleepSync(100 + i * 80);
+        continue;
+      }
+      throw err;
+    }
+  }
+}
+
+function isDatabaseReady(db: DatabaseSync): boolean {
+  try {
+    const tbl = db
+      .prepare("SELECT name FROM sqlite_master WHERE type='table' AND name='site_settings'")
+      .get() as { name?: string } | undefined;
+    if (!tbl?.name) return false;
+    const prodCount = (db.prepare("SELECT COUNT(*) as c FROM products").get() as { c: number }).c;
+    const catCount = (db.prepare("SELECT COUNT(*) as c FROM categories").get() as { c: number }).c;
+    const artCount = (db.prepare("SELECT COUNT(*) as c FROM articles").get() as { c: number }).c;
+    return prodCount >= SEED_PRODUCTS.length && catCount > 0 && artCount > 0;
+  } catch {
+    return false;
+  }
+}
+
 export function getDb(): DatabaseSync {
   if (dbInstance) return dbInstance;
 
@@ -30,10 +64,41 @@ export function getDb(): DatabaseSync {
   }
 
   const db = new DatabaseSync(dbFile);
-  db.exec("PRAGMA journal_mode = WAL;");
-  db.exec("PRAGMA busy_timeout = 5000;");
-  db.exec("PRAGMA synchronous = NORMAL;");
+  db.exec("PRAGMA busy_timeout = 15000;");
   db.exec("PRAGMA foreign_keys = ON;");
+
+  if (isDatabaseReady(db)) {
+    dbInstance = db;
+    return db;
+  }
+
+  runWithLockRetry(() => {
+    db.exec("PRAGMA journal_mode = WAL;");
+    db.exec("PRAGMA synchronous = NORMAL;");
+  });
+
+  runWithLockRetry(() => {
+    db.exec("BEGIN IMMEDIATE;");
+    try {
+      if (!isDatabaseReady(db)) {
+        initializeSchemaAndSeed(db);
+      }
+      db.exec("COMMIT;");
+    } catch (err) {
+      try {
+        db.exec("ROLLBACK;");
+      } catch {
+        // ignore rollback error
+      }
+      throw err;
+    }
+  });
+
+  dbInstance = db;
+  return db;
+}
+
+function initializeSchemaAndSeed(db: DatabaseSync): void {
 
   db.exec(`
     CREATE TABLE IF NOT EXISTS categories (
@@ -170,8 +235,6 @@ export function getDb(): DatabaseSync {
   ensureColumn(db, "admin_users", "is_active", "INTEGER DEFAULT 1");
 
   seedAndMigrateData(db);
-  dbInstance = db;
-  return db;
 }
 
 function seedAndMigrateData(db: DatabaseSync) {
